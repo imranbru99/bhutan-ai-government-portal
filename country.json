@@ -1,0 +1,876 @@
+{
+  "name": "Bhutan",
+  "slug": "bhutan",
+  "iso2": "BT",
+  "accent": "#FF4E12",
+  "capital": "Thimphu",
+  "officialName": "Kingdom of Bhutan",
+  "tagline": "Thimphu files of Lyonchhen Tshering Tobgay's second cabinet, from the citizenship card to skills development",
+  "population": "~790,000 (2025 estimate)",
+  "departmentsOnline": 9,
+  "languages": [
+    "Dzongkha"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Nine ministries, with education and skills development as one minister",
+    "Home affairs and energy changed hands in 2026 inside the same cabinet",
+    "Twenty dzongkhags and their gewogs are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education-and-skills-development",
+    "ministry-of-finance",
+    "ministry-of-home-affairs",
+    "ministry-of-foreign-affairs-and-external-trade",
+    "ministry-of-agriculture-and-livestock"
+  ],
+  "nationalFocus": "Tobgay's second cabinet in Thimphu: the citizenship card, JDWNRH, and education and skills development.",
+  "geo": {
+    "levels": [
+      "Dzongkhag",
+      "Gewog",
+      "Chiwog"
+    ],
+    "regions": [
+      {
+        "name": "Thimphu",
+        "districts": [
+          {
+            "name": "Chang",
+            "areas": [
+              "Chang",
+              "Kawang"
+            ]
+          },
+          {
+            "name": "Kawang",
+            "areas": [
+              "Kawang",
+              "Chang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paro",
+        "districts": [
+          {
+            "name": "Dopshari",
+            "areas": [
+              "Dopshari",
+              "Lungnyi"
+            ]
+          },
+          {
+            "name": "Lungnyi",
+            "areas": [
+              "Lungnyi",
+              "Dopshari"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Punakha",
+        "districts": [
+          {
+            "name": "Guma",
+            "areas": [
+              "Guma",
+              "Kabisa"
+            ]
+          },
+          {
+            "name": "Kabisa",
+            "areas": [
+              "Kabisa",
+              "Guma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wangdue Phodrang",
+        "districts": [
+          {
+            "name": "Thedtsho",
+            "areas": [
+              "Thedtsho",
+              "Bjena"
+            ]
+          },
+          {
+            "name": "Bjena",
+            "areas": [
+              "Bjena",
+              "Thedtsho"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bumthang",
+        "districts": [
+          {
+            "name": "Chokhor",
+            "areas": [
+              "Chokhor",
+              "Tang"
+            ]
+          },
+          {
+            "name": "Tang",
+            "areas": [
+              "Tang",
+              "Chokhor"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trongsa",
+        "districts": [
+          {
+            "name": "Nubi",
+            "areas": [
+              "Nubi",
+              "Langthel"
+            ]
+          },
+          {
+            "name": "Langthel",
+            "areas": [
+              "Langthel",
+              "Nubi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mongar",
+        "districts": [
+          {
+            "name": "Mongar",
+            "areas": [
+              "Mongar",
+              "Drametse"
+            ]
+          },
+          {
+            "name": "Drametse",
+            "areas": [
+              "Drametse",
+              "Mongar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trashigang",
+        "districts": [
+          {
+            "name": "Kanglung",
+            "areas": [
+              "Kanglung",
+              "Bartsham"
+            ]
+          },
+          {
+            "name": "Bartsham",
+            "areas": [
+              "Bartsham",
+              "Kanglung"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samdrup Jongkhar",
+        "districts": [
+          {
+            "name": "Dewathang",
+            "areas": [
+              "Dewathang",
+              "Orong"
+            ]
+          },
+          {
+            "name": "Orong",
+            "areas": [
+              "Orong",
+              "Dewathang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sarpang",
+        "districts": [
+          {
+            "name": "Gelephu",
+            "areas": [
+              "Gelephu",
+              "Dekiling"
+            ]
+          },
+          {
+            "name": "Dekiling",
+            "areas": [
+              "Dekiling",
+              "Gelephu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chhukha",
+        "districts": [
+          {
+            "name": "Phuentsholing",
+            "areas": [
+              "Phuentsholing",
+              "Bongo"
+            ]
+          },
+          {
+            "name": "Bongo",
+            "areas": [
+              "Bongo",
+              "Phuentsholing"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Haa",
+        "districts": [
+          {
+            "name": "Katsho",
+            "areas": [
+              "Katsho",
+              "Samar"
+            ]
+          },
+          {
+            "name": "Samar",
+            "areas": [
+              "Samar",
+              "Katsho"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gasa",
+        "districts": [
+          {
+            "name": "Khatoe",
+            "areas": [
+              "Khatoe",
+              "Khamaed"
+            ]
+          },
+          {
+            "name": "Khamaed",
+            "areas": [
+              "Khamaed",
+              "Khatoe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lhuentse",
+        "districts": [
+          {
+            "name": "Gangzur",
+            "areas": [
+              "Gangzur",
+              "Khoma"
+            ]
+          },
+          {
+            "name": "Khoma",
+            "areas": [
+              "Khoma",
+              "Gangzur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pemagatshel",
+        "districts": [
+          {
+            "name": "Shumar",
+            "areas": [
+              "Shumar",
+              "Zobel"
+            ]
+          },
+          {
+            "name": "Zobel",
+            "areas": [
+              "Zobel",
+              "Shumar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samtse",
+        "districts": [
+          {
+            "name": "Samtse",
+            "areas": [
+              "Samtse",
+              "Tashicholing"
+            ]
+          },
+          {
+            "name": "Tashicholing",
+            "areas": [
+              "Tashicholing",
+              "Samtse"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tsirang",
+        "districts": [
+          {
+            "name": "Tsirangtoed",
+            "areas": [
+              "Tsirangtoed",
+              "Patshaling"
+            ]
+          },
+          {
+            "name": "Patshaling",
+            "areas": [
+              "Patshaling",
+              "Tsirangtoed"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dagana",
+        "districts": [
+          {
+            "name": "Tsendagang",
+            "areas": [
+              "Tsendagang",
+              "Drujegang"
+            ]
+          },
+          {
+            "name": "Drujegang",
+            "areas": [
+              "Drujegang",
+              "Tsendagang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zhemgang",
+        "districts": [
+          {
+            "name": "Trong",
+            "areas": [
+              "Trong",
+              "Nangkor"
+            ]
+          },
+          {
+            "name": "Nangkor",
+            "areas": [
+              "Nangkor",
+              "Trong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trashiyangtse",
+        "districts": [
+          {
+            "name": "Yangtse",
+            "areas": [
+              "Yangtse",
+              "Khamdang"
+            ]
+          },
+          {
+            "name": "Khamdang",
+            "areas": [
+              "Khamdang",
+              "Yangtse"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional monarchy. The Druk Gyalpo is head of state. The prime minister, Lyonchhen, is elected through two rounds of National Assembly elections and chairs the Lhengye Zhungtshog.",
+  "executive": "Verified 2 December 2026: King Jigme Khesar Namgyel Wangchuck; Prime Minister Tshering Tobgay, in his second cabinet since 2024. Tandin Wangchuk is minister for health. Dimple Thapa is minister for education and skills development. From 2026, Lungten Dorji holds home affairs and Sonam Tashi holds energy and natural resources.",
+  "repoDescription": "Bhutan portal for Tshering Tobgay's second cabinet in Thimphu: the citizenship card, JDWNRH, and education and skills development. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Bhutan",
+    "https://www.health.gov.bt"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "Lyonpo Tandin Wangchuk is minister for health. The Jigme Dorji Wangchuck National Referral Hospital in Thimphu is the referral point.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "JDWNRH referral",
+          "description": "JDWNRH referral is filed with Ministry of Health. Lyonpo Tandin Wangchuk is minister for health. The Jigme Dorji Wangchuck National Referral Hospital in Thimphu is the referral point."
+        },
+        {
+          "name": "Village health card",
+          "description": "Village health card is filed with Ministry of Health. Lyonpo Tandin Wangchuk is minister for health. The Jigme Dorji Wangchuck National Referral Hospital in Thimphu is the referral point."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is filed with Ministry of Health. Lyonpo Tandin Wangchuk is minister for health. The Jigme Dorji Wangchuck National Referral Hospital in Thimphu is the referral point."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the JDWNRH referral file, so Ministry of Health sends the applicant back.",
+        "Village health card slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination record was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Health will not open a JDWNRH referral file from a phone photo alone.",
+        "Keep the stamped receipt for Village health card with the Bhutanese citizenship identity card until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File JDWNRH referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for JDWNRH referral",
+              "body": "Lyonpo Tandin Wangchuk is minister for health. The Jigme Dorji Wangchuck National Referral Hospital in Thimphu is the referral point. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the JDWNRH referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the JDWNRH referral receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education-and-skills-development",
+      "name": "Ministry of Education and Skills Development",
+      "description": "Lyonpo Dimple Thapa holds education and skills development, covering school education and adult and higher education in one ministry.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education and Skills Development. Lyonpo Dimple Thapa holds education and skills development, covering school education and adult and higher education in one ministry."
+        },
+        {
+          "name": "Skills certificate",
+          "description": "Skills certificate is filed with Ministry of Education and Skills Development. Lyonpo Dimple Thapa holds education and skills development, covering school education and adult and higher education in one ministry."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education and Skills Development. Lyonpo Dimple Thapa holds education and skills development, covering school education and adult and higher education in one ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the School enrolment file, so Ministry of Education and Skills Development sends the applicant back.",
+        "Skills certificate slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education and Skills Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Education and Skills Development will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Skills certificate with the Bhutanese citizenship identity card until Ministry of Education and Skills Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Lyonpo Dimple Thapa holds education and skills development, covering school education and adult and higher education in one ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Lyonpo Lekey Dorji holds finance. The Department of Revenue and Customs is the tax and customs counter.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Tax return",
+          "description": "Tax return is filed with Ministry of Finance. Lyonpo Lekey Dorji holds finance. The Department of Revenue and Customs is the tax and customs counter."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Lyonpo Lekey Dorji holds finance. The Department of Revenue and Customs is the tax and customs counter."
+        },
+        {
+          "name": "Revenue certificate",
+          "description": "Revenue certificate is filed with Ministry of Finance. Lyonpo Lekey Dorji holds finance. The Department of Revenue and Customs is the tax and customs counter."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Tax return file, so Ministry of Finance sends the applicant back.",
+        "Customs declaration slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Revenue certificate was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Finance will not open a Tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the Bhutanese citizenship identity card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tax return",
+              "body": "Lyonpo Lekey Dorji holds finance. The Department of Revenue and Customs is the tax and customs counter. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tax return receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-home-affairs",
+      "name": "Ministry of Home Affairs",
+      "description": "Lyonpo Lungten Dorji holds home affairs from 2026, after Lyonpo Tshering. The citizenship identity card is this ministry's document.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Citizenship identity card",
+          "description": "Citizenship identity card is filed with Ministry of Home Affairs. Lyonpo Lungten Dorji holds home affairs from 2026, after Lyonpo Tshering. The citizenship identity card is this ministry's document."
+        },
+        {
+          "name": "Census update",
+          "description": "Census update is filed with Ministry of Home Affairs. Lyonpo Lungten Dorji holds home affairs from 2026, after Lyonpo Tshering. The citizenship identity card is this ministry's document."
+        },
+        {
+          "name": "Security clearance",
+          "description": "Security clearance is filed with Ministry of Home Affairs. Lyonpo Lungten Dorji holds home affairs from 2026, after Lyonpo Tshering. The citizenship identity card is this ministry's document."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Citizenship identity card file, so Ministry of Home Affairs sends the applicant back.",
+        "Census update slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Security clearance was issued without the stamp Ministry of Home Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Home Affairs will not open a Citizenship identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Census update with the Bhutanese citizenship identity card until Ministry of Home Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Citizenship identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Citizenship identity card",
+              "body": "Lyonpo Lungten Dorji holds home affairs from 2026, after Lyonpo Tshering. The citizenship identity card is this ministry's document. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Citizenship identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Citizenship identity card receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-and-external-trade",
+      "name": "Ministry of Foreign Affairs and External Trade",
+      "description": "Lyonpo D. N. Dhungyel holds foreign affairs and external trade. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs and External Trade. Lyonpo D. N. Dhungyel holds foreign affairs and external trade. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs and External Trade. Lyonpo D. N. Dhungyel holds foreign affairs and external trade. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card."
+        },
+        {
+          "name": "Trade certificate",
+          "description": "Trade certificate is filed with Ministry of Foreign Affairs and External Trade. Lyonpo D. N. Dhungyel holds foreign affairs and external trade. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Consular registration file, so Ministry of Foreign Affairs and External Trade sends the applicant back.",
+        "Passport application slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trade certificate was issued without the stamp Ministry of Foreign Affairs and External Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Foreign Affairs and External Trade will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the Bhutanese citizenship identity card until Ministry of Foreign Affairs and External Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Lyonpo D. N. Dhungyel holds foreign affairs and external trade. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-livestock",
+      "name": "Ministry of Agriculture and Livestock",
+      "description": "Lyonpo Younten Phuntsho holds agriculture and livestock, the current name rather than the old agriculture-and-forests title.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture and Livestock. Lyonpo Younten Phuntsho holds agriculture and livestock, the current name rather than the old agriculture-and-forests title."
+        },
+        {
+          "name": "Livestock vaccine card",
+          "description": "Livestock vaccine card is filed with Ministry of Agriculture and Livestock. Lyonpo Younten Phuntsho holds agriculture and livestock, the current name rather than the old agriculture-and-forests title."
+        },
+        {
+          "name": "Farm subsidy file",
+          "description": "Farm subsidy file is filed with Ministry of Agriculture and Livestock. Lyonpo Younten Phuntsho holds agriculture and livestock, the current name rather than the old agriculture-and-forests title."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Farmer registration file, so Ministry of Agriculture and Livestock sends the applicant back.",
+        "Livestock vaccine card slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Farm subsidy file was issued without the stamp Ministry of Agriculture and Livestock requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Agriculture and Livestock will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Livestock vaccine card with the Bhutanese citizenship identity card until Ministry of Agriculture and Livestock marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Lyonpo Younten Phuntsho holds agriculture and livestock, the current name rather than the old agriculture-and-forests title. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-commerce-and-employment",
+      "name": "Ministry of Industry, Commerce and Employment",
+      "description": "Lyonpo Namgyal Dorji holds industry, commerce, and employment. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Business licence",
+          "description": "Business licence is filed with Ministry of Industry, Commerce and Employment. Lyonpo Namgyal Dorji holds industry, commerce, and employment. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card."
+        },
+        {
+          "name": "Employment file",
+          "description": "Employment file is filed with Ministry of Industry, Commerce and Employment. Lyonpo Namgyal Dorji holds industry, commerce, and employment. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card."
+        },
+        {
+          "name": "Industrial permit",
+          "description": "Industrial permit is filed with Ministry of Industry, Commerce and Employment. Lyonpo Namgyal Dorji holds industry, commerce, and employment. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Business licence file, so Ministry of Industry, Commerce and Employment sends the applicant back.",
+        "Employment file slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Industrial permit was issued without the stamp Ministry of Industry, Commerce and Employment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Industry, Commerce and Employment will not open a Business licence file from a phone photo alone.",
+        "Keep the stamped receipt for Employment file with the Bhutanese citizenship identity card until Ministry of Industry, Commerce and Employment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business licence",
+              "body": "Lyonpo Namgyal Dorji holds industry, commerce, and employment. Residents open the file in Thimphu and must show the Bhutanese citizenship identity card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Business licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business licence receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-infrastructure-and-transport",
+      "name": "Ministry of Infrastructure and Transport",
+      "description": "Lyonpo Chandra Bahadur Gurung holds infrastructure and transport, the successor title to works and human settlement.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Infrastructure and Transport. Lyonpo Chandra Bahadur Gurung holds infrastructure and transport, the successor title to works and human settlement."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Infrastructure and Transport. Lyonpo Chandra Bahadur Gurung holds infrastructure and transport, the successor title to works and human settlement."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Infrastructure and Transport. Lyonpo Chandra Bahadur Gurung holds infrastructure and transport, the successor title to works and human settlement."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Driving licence file, so Ministry of Infrastructure and Transport sends the applicant back.",
+        "Road report slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Building permit was issued without the stamp Ministry of Infrastructure and Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Infrastructure and Transport will not open a Driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Road report with the Bhutanese citizenship identity card until Ministry of Infrastructure and Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence",
+              "body": "Lyonpo Chandra Bahadur Gurung holds infrastructure and transport, the successor title to works and human settlement. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy-and-natural-resources",
+      "name": "Ministry of Energy and Natural Resources",
+      "description": "Lyonpo Sonam Tashi holds energy and natural resources from 2026, after Gem Tshering. Hydropower and forests sit here.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Energy and Natural Resources. Lyonpo Sonam Tashi holds energy and natural resources from 2026, after Gem Tshering. Hydropower and forests sit here."
+        },
+        {
+          "name": "Forest permit",
+          "description": "Forest permit is filed with Ministry of Energy and Natural Resources. Lyonpo Sonam Tashi holds energy and natural resources from 2026, after Gem Tshering. Hydropower and forests sit here."
+        },
+        {
+          "name": "Hydropower query",
+          "description": "Hydropower query is filed with Ministry of Energy and Natural Resources. Lyonpo Sonam Tashi holds energy and natural resources from 2026, after Gem Tshering. Hydropower and forests sit here."
+        }
+      ],
+      "commonIssues": [
+        "The Bhutanese citizenship identity card spelling does not match the Electricity account file, so Ministry of Energy and Natural Resources sends the applicant back.",
+        "Forest permit slots in Thimphu fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Hydropower query was issued without the stamp Ministry of Energy and Natural Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bhutanese citizenship identity card. Ministry of Energy and Natural Resources will not open a Electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for Forest permit with the Bhutanese citizenship identity card until Ministry of Energy and Natural Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account",
+              "body": "Lyonpo Sonam Tashi holds energy and natural resources from 2026, after Gem Tshering. Hydropower and forests sit here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bhutanese citizenship identity card to the form",
+              "body": "The name and number on the Bhutanese citizenship identity card must match the Electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account receipt before you leave Thimphu. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
